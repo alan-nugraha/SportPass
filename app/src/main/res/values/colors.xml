@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#2A6FDB</color>
+    <color name="primary_soft">#E3EEFC</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <color name="bg_top">#EEF5FE</color>
+    <color name="bg_bottom">#BFD8F5</color>
+    <color name="hero_end">#5AA2F0</color>
+    <color name="glass">#D9FFFFFF</color>
+    <color name="glass_on_blue">#33FFFFFF</color>
+    <color name="on_primary_muted">#DCE9FB</color>
+    <color name="splash_top">#2A6FDB</color>
+    <color name="splash_bottom">#7BB8EE</color>
+
+    <color name="background">#FFFFFF</color>
+    <color name="surface_muted">#EEF2F7</color>
+    <color name="text_primary">#0F1B2D</color>
+    <color name="text_secondary">#4A5B70</color>
+    <color name="outline">#9DB3CF</color>
+    <color name="border">#D6E3F3</color>
+
+    <color name="chip_primary">#FFFFFF</color>
+    <color name="on_chip_primary">#2A6FDB</color>
+    <color name="chip_neutral">#EEF2F7</color>
+    <color name="on_chip_neutral">#3F4A5A</color>
+    <color name="chip_warning">#FEF3C7</color>
+    <color name="on_chip_warning">#92400E</color>
+    <color name="error">#B91C1C</color>
+</resources>

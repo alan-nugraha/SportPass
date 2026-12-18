@@ -1,0 +1,95 @@
+<resources>
+    <string name="app_name">SportPass</string>
+    <string name="tagline">Pinjam alat olahraga jadi mudah</string>
+    <string name="loading">Memuat…</string>
+    <string name="splash_headline">Pinjam.\nMain.\nKembalikan.</string>
+
+    <string name="login_subtitle">Silakan login untuk melanjutkan</string>
+    <string name="register_title">Register</string>
+    <string name="register_subtitle">Buat akun baru untuk melanjutkan</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="status">Status</string>
+    <string name="hint_username">Masukkan username</string>
+    <string name="hint_password">Masukkan password</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="reset">Reset</string>
+    <string name="no_account">Belum punya akun?</string>
+    <string name="create_here"><u>Buat di sini</u></string>
+    <string name="have_account">Sudah punya akun?</string>
+    <string name="login_here"><u>Masuk di sini</u></string>
+    <string name="error_username_empty">Username wajib diisi</string>
+    <string name="error_password_empty">Password wajib diisi</string>
+    <string name="error_status_empty">Pilih status terlebih dahulu</string>
+    <string name="error_login_failed">Username, password, atau status tidak sesuai</string>
+    <string name="login_success">Login berhasil sebagai %1$s</string>
+    <string-array name="status_options">
+        <item>Pilih status</item>
+        <item>Admin</item>
+        <item>User</item>
+    </string-array>
+
+    <string name="logout">Logout</string>
+    <string name="logout_confirm">Keluar dari akun ini dan kembali ke halaman login?</string>
+    <string name="cancel">Batal</string>
+    <string name="close">Tutup</string>
+    <string name="menu_home">Beranda</string>
+    <string name="menu_equipment">Alat</string>
+    <string name="menu_rentals">Peminjaman</string>
+
+    <string name="welcome">Selamat datang,</string>
+    <string name="hello">Halo, %1$s</string>
+    <string name="access_full">Akses Penuh</string>
+    <string name="access_limited">Akses Terbatas</string>
+    <string name="access_info_admin">Sebagai Admin (petugas pos), Anda dapat mengakses semua fitur di aplikasi ini.</string>
+    <string name="access_info_user">Sebagai User (pengunjung), beberapa fitur hanya tersedia untuk Admin.</string>
+    <string name="available_features">Fitur yang tersedia</string>
+    <string name="stat_active_admin">%1$d sedang dipinjam</string>
+    <string name="stat_active_user">%1$d pinjaman aktif</string>
+    <string name="stat_available">%1$d unit tersedia</string>
+
+    <string name="feature_manage_equipment">Kelola Alat</string>
+    <string name="feature_catalog">Katalog Alat</string>
+    <string name="feature_rentals">Peminjaman</string>
+    <string name="feature_my_rentals">Pinjaman Saya</string>
+    <string name="feature_report">Laporan</string>
+    <string name="feature_low_stock">Stok Menipis</string>
+    <string name="feature_visitors">Pengunjung</string>
+    <string name="feature_help">Bantuan</string>
+
+    <string name="report_body">Jenis alat: %1$d\nTotal unit: %2$d\nSedang dipinjam: %3$d\nTransaksi selesai: %4$d\nPendapatan: %5$s</string>
+    <string name="low_stock_none">Semua stok alat masih aman.</string>
+    <string name="low_stock_item">• %1$s: sisa %2$d dari %3$d</string>
+    <string name="visitors_none">Belum ada pengunjung yang meminjam.</string>
+    <string name="help_admin">• Menu Alat: tambah atau kurangi stok alat (unit yang sedang dipinjam tidak bisa dikurangi).\n• Menu Peminjaman: konfirmasi pengembalian alat.\n• Biaya dihitung per jam, dibulatkan ke atas, minimal 1 jam.</string>
+    <string name="help_user">• Pilih alat di menu Alat lalu tekan Pinjam.\n• Ambil alat di pos dan tunjukkan menu Peminjaman ke petugas.\n• Kembalikan alat ke petugas. Biaya dihitung per jam, dibulatkan ke atas, minimal 1 jam.</string>
+
+    <string name="equipment_title_admin">Kelola Alat</string>
+    <string name="equipment_title_user">Katalog Alat</string>
+    <string name="equipment_subtitle_admin">Atur jumlah unit setiap alat</string>
+    <string name="equipment_subtitle_user">Pilih alat yang ingin dipinjam</string>
+    <string name="equipment_stock">%1$s/jam · sisa %2$d dari %3$d</string>
+    <string name="equipment_stock_admin">%1$s/jam · sisa %2$d</string>
+    <string name="borrow">Pinjam</string>
+    <string name="out_of_stock">Habis</string>
+    <string name="add_stock">Tambah stok</string>
+    <string name="remove_stock">Kurangi stok</string>
+    <string name="borrow_title">Pinjam %1$s?</string>
+    <string name="borrow_message">Tarif %1$s per jam. Ambil alat di pos peminjaman dan tunjukkan menu Peminjaman ke petugas.</string>
+    <string name="borrow_success">%1$s berhasil dipinjam</string>
+    <string name="borrow_failed">Stok %1$s sedang habis</string>
+    <string name="remove_stock_failed">Semua unit %1$s sedang dipinjam</string>
+
+    <string name="rentals_title_admin">Data Peminjaman</string>
+    <string name="rentals_title_user">Pinjaman Saya</string>
+    <string name="rentals_summary">%1$d dipinjam · %2$d selesai</string>
+    <string name="rentals_empty">Belum ada peminjaman.</string>
+    <string name="rental_meta">\@%1$s · mulai %2$s</string>
+    <string name="rental_active">Dipinjam</string>
+    <string name="rental_done">Selesai · %1$s</string>
+    <string name="confirm_return">Konfirmasi Kembali</string>
+    <string name="return_title">Konfirmasi pengembalian</string>
+    <string name="return_message">%1$s dari @%2$s\nDurasi ditagih: %3$d jam\nBiaya: %4$s</string>
+    <string name="return_success">Pengembalian %1$s dicatat</string>
+</resources>
